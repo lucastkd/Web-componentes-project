@@ -7,3 +7,4 @@
 
 ## Sobre o Projeto
 Este projeto é uma aplicaçao de estudo focado no desenvolvimento web, utilizando técnicas de componentização (Vanilla).
+teste
